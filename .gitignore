@@ -1,0 +1,8 @@
+# Copyrighted source files stay on the local machine.
+*.pdf
+
+# Obsidian runtime state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.trash/
