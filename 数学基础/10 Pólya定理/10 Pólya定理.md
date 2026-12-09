@@ -27,6 +27,5 @@ tags:
 
 Levin 第 4 版没有这一部分。Burnside 计数定理摘自 Judson，许可是 GFDL。
 
-- [[Burnside计数定理]] — Judson 定理 14.3.3
-
-Judson 的这一节没有 Pólya 计数定理，也没有它的母函数形式和图的计数。
+- [[Burnside计数定理]] — Judson 定理 14.3.3，许可是 GFDL
+- [[Pólya计数定理]] — Keller–Trotter 第 15.4、15.5.3 节：循环指标、定理 15.11 的母函数、四个顶点的不同构图。许可是 CC BY-SA 4.0，不并入 Judson 的那一页
